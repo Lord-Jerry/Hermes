@@ -30,7 +30,9 @@ We were using Sequin. It worked... until it didn't.
 **January 26th, 2026** — replication slot invalidated. 3am alert. Customers impacted.
 
 **January 27th, 2026** — it happened again. Two nights in a row.
+
 **January 28th, 2026** — it happened again.
+
 **January 29th, 2026** — it happened again. four nights in a row.
 
 The pattern was always the same: peak traffic hits, or some heavy background cron runs during low peak hours, Sequin can't deliver to the sink fast enough, WAL grows, Postgres invalidates the slot. Data lost. Customers affected. Me scrambling to recover at 3am.
